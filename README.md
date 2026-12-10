@@ -194,6 +194,7 @@ Este projeto depende de bibliotecas não-oficiais (`yt-dlp`) que extraem mídia 
 - Repositório: <https://github.com/lucas-h-rosa/youtube-transcriber-web>
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
+- E-mail: contato.lucashrosa@gmail.com
 
 ---
 

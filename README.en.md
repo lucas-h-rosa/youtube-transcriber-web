@@ -194,6 +194,7 @@ This project relies on unofficial libraries (`yt-dlp`) that extract media from Y
 - Repository: <https://github.com/lucas-h-rosa/youtube-transcriber-web>
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
+- Email: contato.lucashrosa@gmail.com
 
 ---
 
