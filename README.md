@@ -42,17 +42,17 @@ Aplicação web local para baixar vídeos do YouTube em `mp3` ou `mp4` e transcr
 
 ## 🧭 Sumário
 
-- [Arquitetura](#-arquitetura)
+- [Arquitetura](#️-arquitetura)
 - [Tecnologias](#-tecnologias)
 - [Regras de construção do projeto](#-regras-de-construção-do-projeto)
-- [Requisitos](#-requisitos)
+- [Requisitos](#️-requisitos)
 - [Instalação](#-instalação)
 - [Variáveis de Ambiente](#-variáveis-de-ambiente)
-- [Execução](#-execução)
+- [Execução](#️-execução)
 - [Endpoints Principais](#-endpoints-principais)
-- [Interface Web](#-interface-web)
-- [Avisos](#-avisos)
-- [Autor](#-autor)
+- [Interface Web](#️-interface-web)
+- [Avisos](#️-avisos)
+- [Autor](#‍-autor)
 - [Licença](#-licença)
 
 ---

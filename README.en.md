@@ -42,17 +42,17 @@ A local web application to download YouTube videos as `mp3` or `mp4` and transcr
 
 ## 🧭 Table of Contents
 
-- [Architecture](#-architecture)
+- [Architecture](#️-architecture)
 - [Tech Stack](#-tech-stack)
 - [Project Ground Rules](#-project-ground-rules)
-- [Requirements](#-requirements)
+- [Requirements](#️-requirements)
 - [Installation](#-installation)
-- [Environment Configuration](#-environment-configuration)
-- [Usage](#-usage)
+- [Environment Variables](#-environment-variables)
+- [Usage](#️-usage)
 - [Main Endpoints](#-main-endpoints)
-- [Web Interface](#-web-interface)
-- [Disclaimer](#-disclaimer)
-- [Author](#-author)
+- [Web Interface](#️-web-interface)
+- [Disclaimer](#️-disclaimer)
+- [Author](#‍-author)
 - [License](#-license)
 
 ---
@@ -134,7 +134,7 @@ python -m venv .venv
 
 ---
 
-## 🔐 Environment Configuration
+## 🔐 Environment Variables
 
 Create `.env` based on `.env.example`:
 
