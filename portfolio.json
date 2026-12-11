@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lucas-h-rosa/portfolio-web/main/docs/portfolio.schema.json",
+  "name": "YouTube Transcriber",
+  "group": "IA",
+  "tagline": "Transcrição local de áudio com exportação em texto e Markdown.",
+  "problem": "Transformar áudio em texto consultável mantendo o processamento na própria máquina.",
+  "solution": "FastAPI com faster-whisper e revisão opcional com Ollama local.",
+  "detail": "Segmentos com marcação temporal, exportação e alternativa por regras quando o Ollama está indisponível.",
+  "stack": [
+    "Python",
+    "FastAPI",
+    "Whisper",
+    "Ollama"
+  ],
+  "order": 7,
+  "image": "docs/cover.webp",
+  "imageAlt": "Tela do YouTube Transcriber com seleção de ação, campo de URLs e painel de resultado."
+}
